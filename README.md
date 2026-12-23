@@ -1,10 +1,31 @@
+![Kingdom Capitol AI Agents](kingdom-banner.png)
+
+![ChatGPT scheduled tasks](https://img.shields.io/badge/ChatGPT-scheduled_tasks-075647?style=flat-square) ![Upload-Post](https://img.shields.io/badge/Upload--Post-LinkedIn-075647?style=flat-square) ![Human approval required](https://img.shields.io/badge/Publishing-human_approval-E1BD72?style=flat-square)
+
 # Kingdom Capitol AI Agents
 
 **9 roles · 5 scheduled ChatGPT tasks · 1 human approver**
 
-I built this workflow to turn my [Azure engineering labs](https://github.com/Blessed2525/Azure-Cloud-Engineering-Labs) into technical posts I can stand behind. It also helps me research career opportunities and review how my content performs.
+I built this workflow to turn my [Azure engineering labs](https://github.com/Blessed2525/Azure-Cloud-Engineering-Labs) into technical walkthroughs, architecture notes and troubleshooting stories. It also helps me research career opportunities and review engagement.
 
-The key design decision was separating drafting from publishing. A scheduled task can prepare a post and flag a missing attachment. Only I can approve the exact caption, attachment and time for scheduling through Upload-Post.
+I keep publishing separate from drafting. I review the exact caption, attachment and time before scheduling a post through Upload-Post. If a submission times out, I check the queue before retrying to avoid posting twice.
+
+## Who does what
+
+Each box below represents one scheduled task. The lines group responsibilities under my review. The tasks run on timers and may need a manual handoff.
+
+```mermaid
+flowchart TB
+    J["Justin · Final approval"] --- K["King’s Hand · Morning brief<br/>Chancellor · Analytics<br/>Strategist · Weekly plan"]
+    K --- A["Archivist · Lab evidence<br/>Scout · Open roles<br/>Ambassador · Contacts"]
+    K --- S["Scribe<br/>Draft captions"]
+    K --- T["Sentinel<br/>Check technical claims"]
+    K --- H["Herald<br/>Prepare approval package"]
+    classDef owner fill:#E4C174,color:#102D25,stroke:#BB903A
+    classDef task fill:#073D32,color:#FFFFFF,stroke:#C8A868
+    class J owner
+    class K,A,S,T,H task
+```
 
 ## How a lab becomes four posts
 
